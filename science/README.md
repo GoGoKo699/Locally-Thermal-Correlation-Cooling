@@ -1,0 +1,13 @@
+# Science overview
+
+The bath and target have the same local energy gap. Each bath site looks Gibbs in isolation. A joint bath state can nevertheless place the excitations unevenly across its normal orbitals, creating a cold orbital that the controller can extract and swap into the target.
+
+| Read | What it establishes |
+|---|---|
+| [Assumptions and context](assumptions-and-context.md) | The supplied bath, the charge-preserving control class, the error criterion and the correlation resource. |
+| [Exact cooling and reset frontier](frontier.md) | Sector sorting, the entropy upper bound, and the attaining nearest-neighbor circuit. |
+| [Witnesses and extensions](witnesses-and-extensions.md) | The two-mode separability floor, exact reset of several targets, and the population-inverted counterexample. |
+| [Related work](../references/RELATED_WORK.md) | Prior cooling and thermodynamic correlation results and their relationship to this experiment. |
+| [Verification](../verification/README.md) | What the finite checks reproduce and which conclusions follow from proof. |
+
+The finite-size converse treats the bath state and the joint unitary as optimization variables. The construction uses the supplied correlation by coherent mode rotation. The two-mode witness permits interacting controls on the target and both bath modes, so its threshold certifies a property of the bath itself under the stated model.

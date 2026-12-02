@@ -1,0 +1,18 @@
+# Locally Thermal Correlation Cooling
+
+> Exact bath correlation cost for one-shot equal-gap reset, with arbitrary number-conserving control in the converse and a short quadratic circuit for attainment.
+
+## Science
+
+- [Overview](science/README.md): central question and routes through the account.
+- [Assumptions and context](science/assumptions-and-context.md): finite bath, equal gaps, independent target and supplied correlation.
+- [Frontier](science/frontier.md): cooling and half-diamond reset theorem, sector sorting, partition bound, and cold-orbital extraction.
+- [Witnesses and extensions](science/witnesses-and-extensions.md): separability floor, multiple perfect resets, and the population-inverted separation.
+- [Related work](references/RELATED_WORK.md): precedents, sources and comparison boundaries.
+
+## Learn and reproduce
+
+- [Learning index](learning/README.md): entry points by learning goal.
+- [Lostaglio bridge](learning/LOSTAGLIO_BRIDGE.md): source sections, notation and a worked example.
+- [Milestones](learning/MILESTONES.md): 30 background and narrative targets.
+- [Verification](verification/README.md): finite checks, expected output and its interpretation.
