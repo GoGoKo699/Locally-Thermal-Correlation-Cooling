@@ -12,7 +12,7 @@ The lower bound holds for every bath positive under partial transpose across all
 
 ## Work equality for a reset channel
 
-Use the [equal-gap model](assumptions-and-context.md) with three bath qubits, an initially independent target and reference, and a unitary conserving total occupation. The gap is $`\Delta>0`$ and $`\beta\Delta=\ln((1-q)/q)`$, where $`\beta=1/(k_BT)`$. Write $`\tau_x=\operatorname{diag}(1-x,x)`$. The protocol must reset every input to within $`e`$ of vacuum replacement in half-diamond distance. To price the recovery, initialize the target in $`\tau_q`$ and let $`S'`$ and $`B'`$ denote the output target and spent bath.
+Use the [equal-gap model](assumptions-and-context.md) with three bath qubits, an initially independent target and reference, and a unitary conserving total occupation. The gap is $`\Delta>0`$ and $`\beta\Delta=\ln((1-q)/q)`$, where $`\beta=1/(k_BT)`$. Write $`\tau_x=\mathrm{diag}(1-x,x)`$. The protocol must reset every input to within $`e`$ of vacuum replacement in half-diamond distance. To price the recovery, initialize the target in $`\tau_q`$ and let $`S'`$ and $`B'`$ denote the output target and spent bath.
 
 Take the interaction to be off at the boundaries. Joint energy and entropy conservation give the free energy loss of the bath,
 
@@ -60,7 +60,7 @@ Normalize the eigenvalues encoded by $`Q`$ by dividing by $`1-e`$. The sector ca
 
 ## A lower bound for separable baths
 
-Hereafter $`q=9/20`$ and $`e=3/200`$. Write the $`R`$ weights in excitation order as $`(a,b,c,d)`$, so $`n=b+c+2d=267/200`$. The three-excitation weight of $`B`$ is $`z=ed`$. Let $`D`$ be its two-excitation block, $`p_2=\operatorname{Tr}D`$, $`\nu=\lambda_{\max}(D)`$ and $`u=p_2-\nu`$. Write $`D_*`$ for the largest diagonal entry of $`D`$, at doubleton $`AB`$ after permuting the site names, and $`t=p_2-D_*`$.
+Hereafter $`q=9/20`$ and $`e=3/200`$. Write the $`R`$ weights in excitation order as $`(a,b,c,d)`$, so $`n=b+c+2d=267/200`$. The three-excitation weight of $`B`$ is $`z=ed`$. Let $`D`$ be its two-excitation block, $`p_2=\mathrm{Tr}D`$, $`\nu=\lambda_{\max}(D)`$ and $`u=p_2-\nu`$. Write $`D_*`$ for the largest diagonal entry of $`D`$, at doubleton $`AB`$ after permuting the site names, and $`t=p_2-D_*`$.
 
 The estimated leakage follows by applying the reset to an occupied target. The three-excitation joint sector has only one ground-output slot and the four-excitation sector has none, so $`u+z\le e`$. The mean-occupation identity gives $`p_2\ge 3q-1-2z\ge0.32`$, hence $`\nu\ge0.305`$. The two other possible $`D`$ eigenvalues from the work-equality spectrum are $`eb,ec\le e`$. Thus $`\nu=(1-e)d`$.
 
