@@ -15,4 +15,8 @@ Take two bath sites with $`q=1/4`$ and ask for an exact vacuum reset. Give the s
 
 The example gives an upper bound for the minimum required resource. The [finite-bath converse](../science/frontier.md) supplies the matching lower bound by counting eigenvalues inside each energy sector and applying an entropy variational bound. The [two-mode witness](../science/witnesses-and-extensions.md) shows that a separable bath with these same marginal occupations cannot reduce a Gibbs target below $`1/16`$, even when the controller can interact with all three modes.
 
+## A bath can retain useful free energy after reset
+
+After the cold mode has been extracted and swapped, the other bath modes may still carry excess free energy. Follow the [three-mode ledger](../science/reversible-work.md#work-equality-for-a-reset-channel) and derive the bath loss from energy and entropy conservation. Check that its excess over the target free-energy gain is exactly final target–bath mutual information. The zero-excess condition leads to the [sector-spectrum criterion](../science/reversible-work.md#what-the-bath-spectrum-must-contain). Compare the relative entropy used for asymptotic mean work with the review's deterministic work costs in Section II C.3.
+
 The review supplies the background framework. The optimized correlation cost, its attaining circuit, and the witness are derived in the project's scientific pages.

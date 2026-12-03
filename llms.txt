@@ -8,6 +8,7 @@
 - [Assumptions and context](science/assumptions-and-context.md): finite bath, equal gaps, independent target and supplied correlation.
 - [Frontier](science/frontier.md): cooling and half-diamond reset theorem, sector sorting, partition bound, and cold-orbital extraction.
 - [Witnesses and extensions](science/witnesses-and-extensions.md): separability floor, multiple perfect resets, and the population-inverted separation.
+- [Three-mode reset at minimum reversible work](science/reversible-work.md): work ledger, sector-spectral factorization, all-PPT lower bound, and a fully separable construction at 1.5% error.
 - [Related work](references/RELATED_WORK.md): precedents, sources and comparison boundaries.
 
 ## Learn and reproduce

@@ -7,6 +7,7 @@ The bath and target have the same local energy gap. Each bath site looks Gibbs i
 | [Assumptions and context](assumptions-and-context.md) | The supplied bath, the charge-preserving control class, the error criterion and the correlation resource. |
 | [Exact cooling and reset frontier](frontier.md) | Sector sorting, the entropy upper bound, and the attaining nearest-neighbor circuit. |
 | [Witnesses and extensions](witnesses-and-extensions.md) | The two-mode separability floor, exact reset of several targets, and the population-inverted counterexample. |
+| [Three-mode reset at minimum reversible work](reversible-work.md) | The sector-spectrum criterion, a separable inventory bound, and an explicit work-attaining bath at finite error. |
 | [Related work](../references/RELATED_WORK.md) | Prior cooling and thermodynamic correlation results and their relationship to this experiment. |
 | [Verification](../verification/README.md) | What the finite checks reproduce and which conclusions follow from proof. |
 
