@@ -356,12 +356,12 @@ The 30 milestones trace the exact cooling and reset frontier from thermal operat
 
 ### M30 The complete resource account
 
-**Central question.** How do the bound, the circuit and the witness fit together?
+**Central question.** Which parts of the initial bath inventory are spent during reset, and what bath spectra attain the minimum work on the Gibbs test?
 
-**Understanding target.** Identify the precise hypotheses of each result, reproduce the finite checks, and connect their tested cases to the proofs and related work.
+**Understanding target.** Derive the Gibbs-test work identity and the equality condition of zero final target–bath mutual information. Trace the two qubit occupation ratios through the sector-spectrum identity, and explain why the fully separable construction needs a larger initial inventory at the same work.
 
-**Prerequisites.** [M20](#m20-the-entropy-frontier), [M23](#m23-uniform-reset-at-inverted-populations), [M24](#m24-the-large-bath-inventory), [M25](#m25-the-two-site-separability-floor), [M26](#m26-separable-reset-for-an-unknown-input), [M28](#m28-several-cold-orbitals), [M29](#m29-an-interacting-counterexample).
+**Prerequisites.** [M04](#m04-charge-sectors-and-their-dimensions), [M10](#m10-reset-error-with-a-reference), [M11](#m11-separability-and-partial-transpose), [M12](#m12-inventory-and-formation-work), [M20](#m20-the-entropy-frontier), [M26](#m26-separable-reset-for-an-unknown-input).
 
-**Conceptual connection.** One control model supports an exact resource cost, a calibrated witness and a boundary where the fixed-input claim changes.
+**Conceptual connection.** At fixed reset error, the work ledger credits the spent bath for the free energy it still holds. The simultaneous requirement of low initial inventory and minimum work constrains the bath's spectrum inside each occupation sector.
 
-**Canonical source.** [Verification](../verification/README.md) and [related work](../references/RELATED_WORK.md).
+**Canonical source.** [Three-mode reset at minimum reversible work](../science/reversible-work.md) and [verification](../verification/README.md).

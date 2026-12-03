@@ -35,6 +35,8 @@ The first term is the increase in the target's Gibbs-relative free energy on the
 
 The circuit counts the mode rotations required to distribute and recover the cold mode once the input states are supplied. Its correlation budget quantifies the supplied bath as a state. Work, time, and device costs for fabricating that state from a laboratory reservoir are separate quantities.
 
+The [three-mode work comparison](reversible-work.md) adds an ideal reversible mean-work ledger for the Gibbs test input. It compares the correlation supplied at the start with the net work needed to restore the spent bath. The channel guarantee still holds for arbitrary target-reference inputs.
+
 ## Scientific context
 
 - Xuereb et al. characterize unitary qubit cooling using product thermal machines and reduce optimized cooling to rearrangement in the available energy sectors. Their equal-temperature energy-conserving case fixes the full Gibbs product. Here the one-site temperatures still agree and only the bath's joint state varies. Optimizing over that joint state turns sector sorting into a bound on the required correlation inventory. [Cooling a Qubit Using n Others](https://doi.org/10.1103/hrph-dbv7)

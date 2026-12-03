@@ -17,6 +17,7 @@ where $`h`$ is binary entropy. The bath contains a delocalized orbital of occupa
 | Can many-body interactions reduce the correlation cost? | The [converse](science/frontier.md) covers every joint unitary that preserves total excitation. |
 | Can two separable bath modes reset perfectly? | For $`0\lt q\leq 1/2`$, target occupation below $`q^2`$ on a Gibbs input witnesses entanglement. The best uniform reset error with two separable bath modes is $`q^2`$. |
 | Can one bath reset several targets exactly? | For $`r`$ targets and $`0\lt q\lt 1`$, exact reset is feasible when $`mq\leq m-r`$. The cost is fixed by the number and occupation of the remaining warm orbitals. |
+| How much correlation is needed at minimum reversible work? | [Three-mode work equality](science/reversible-work.md) characterizes the bath spectrum. At 1.5% half-diamond error, fully separable baths need 0.84220–0.85050 nats at the minimum work, versus 0.71466 nats with unrestricted baths. |
 | What changes at population inversion? | At $`q=3/4`$, an interacting unitary beats the quadratic cost for cooling a fixed Gibbs input to occupation $`3/5`$. The uniform reset bound still holds. |
 
 The [two-mode witness, multiple-target theorem and inverted example](science/witnesses-and-extensions.md) give the models and proofs. The [physical assumptions and context](science/assumptions-and-context.md) explain the distinction between supplied bath correlation, formation work, and extraction gates.
@@ -32,6 +33,7 @@ Run the finite checks with Python 3.11 or later. The [verification guide](verifi
 
 ```bash
 python verification/check_cooling.py
+python verification/check_reversible_work.py
 ```
 
 ## Purpose and contact
