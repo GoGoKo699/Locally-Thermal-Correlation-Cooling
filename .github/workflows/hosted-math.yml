@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'cf90fbf39b5a366eaee11ebf330a188723fc0d39'
+      CAPTURE_REVISION: 'a9cd25315907b9e9e736b0ed331550df24e95f87'
       PROOF_PAGE: 'science/joint-reset.md'
     steps:
       - name: Check out validation helper source
