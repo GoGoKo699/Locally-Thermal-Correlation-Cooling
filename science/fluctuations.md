@@ -13,7 +13,7 @@ Fix $`0\lt q\lt1`$, joint half-diamond tolerance $`0\lt x\lt1`$ and $`p=1-x`$. L
 Here $`V\ge0`$ and the energy variance is $`\Delta^2\mathrm{Var}(N_B)`$. In particular, $`V=0`$ permits ordinary fluctuations of order $`\sqrt m`$ in the energy. Define
 
 ```math
-d_*=\min\!\left\{\frac{a q}{1-pa},\sqrt{\frac{V}{px}}\right\},
+d_*=\min\!\left\{\frac{a q}{1-pa},\sqrt{V/(px)}\right\},
 ```
 
 ```math

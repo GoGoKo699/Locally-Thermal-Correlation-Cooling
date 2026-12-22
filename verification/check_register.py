@@ -188,4 +188,4 @@ def example():
 if __name__ == "__main__":
     print(f"{finite()} finite frontiers, {split_checks()} sector permutation tests")
     print(f"{supply_checks()} mixtures and their Gaussian components")
-    print(f"Costs per bath site in nats (unrestricted, concentrated, Gaussian): {example()}")
+    print(f"Costs (nats/site): {example()}")
