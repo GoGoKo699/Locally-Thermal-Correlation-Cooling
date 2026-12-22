@@ -1,6 +1,22 @@
 # Locally Thermal Correlation Cooling
 
-**How much correlation must a finite bath supply to reset a target when every bath mode is already at the target’s temperature?** An exact entropy bound answers this question even when the controller can apply arbitrary energy-conserving interactions. A sequence of nearest-neighbor mode rotations reaches the bound.
+**How much correlation does a bath need to erase a quantum register if each bath site looks thermal?** One energy-conserving unitary must reset the entire register, even when its input is entangled with a reference. The exact answer depends on how errors can occur together.
+
+One optimal bath hides a block of orbitals that is jointly empty with the required success probability. A fixed mode rotation exposes the block and an exchange transfers it to the targets. The [finite-register theorem](science/joint-reset.md) gives the minimum initial total correlation for every joint error tolerance, allowing arbitrary conserving interactions.
+
+## The role of energy fluctuations
+
+Consider equal gaps, 30% excitation at every bath site, one target per two bath sites and 25% allowed half-diamond error to joint vacuum replacement. As the bath grows, the minimum cost per bath site depends on the supplied state.
+
+| Bath supply | Nats per site |
+|---|---:|
+| Any correlations compatible with the marginals | 0.178147 |
+| Total excitation has standard deviation sublinear in bath size | 0.205769 |
+| Number-conserving fermionic Gaussian state | 0.274358 |
+
+The lowest cost requires energy fluctuations proportional to bath size. A Gaussian bath pays the perfect-reset cost per site even at fixed nonzero error. The [variance bound and construction](science/fluctuations.md) give the full tradeoff when the target fraction is strictly between zero and the empty-site probability.
+
+## One target
 
 For $`m\geq2`$ bath modes of equal gap, let $`q`$ be their common Gibbs occupation and let $`x`$ be the allowed half-diamond error to vacuum replacement. For $`0\lt q\lt 1`$ the feasible error floor is $`\max(0,mq-(m-1))`$. From that floor to $`x=q`$, the minimum initial bath correlation, in nats, is
 
@@ -32,6 +48,7 @@ The [two-mode witness, multiple-target theorem and inverted example](science/wit
 Run the finite checks with Python 3.11 or later. The [verification guide](verification/README.md) describes their scope.
 
 ```bash
+python verification/check_register.py
 python verification/check_cooling.py
 python verification/check_reversible_work.py
 ```

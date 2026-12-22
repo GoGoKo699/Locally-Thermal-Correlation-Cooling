@@ -52,7 +52,7 @@ where $`P`$ encodes the initial bath, and $`P'`$ encodes the spent bath rescaled
 Q(X)=Q_0+Q_1X+Q_2X^2.
 ```
 
-The coefficients of $`Q_0=P_0`$ are nonnegative, and the coefficients of $`Q_2=a_e^{-1}P_3`$ are nonnegative. At most one positive eigenvalue lies in the initial vacuum sector, so $`Q_0`$ is zero or a single monomial of multiplicity one. If $`Q_1`$ had a negative coefficient, its monomial would have to occur in both $`a_eQ_0`$ and $`a_qQ_0`$ to cancel it in both first-sector spectra. Those supports are disjoint. Thus every quotient coefficient is nonnegative, even at degeneracies.
+The coefficients of $`Q_0=P_0`$ are nonnegative, and the coefficients of $`Q_2=a_e^{-1}P_3`$ are nonnegative. At most one positive eigenvalue lies in the initial vacuum sector, so $`Q_0`$ is zero or a single monomial of multiplicity one. If $`Q_1`$ had a negative coefficient, its monomial would have to occur in both $`a_{e} Q_0`$ and $`a_{q} Q_0`$ to cancel it in both first-sector spectra. Those supports are disjoint. Thus every quotient coefficient is nonnegative, even at degeneracies.
 
 The initial bath's sector capacities are $`(1,3,3,1)`$. Let $`r_j`$ count monomials in $`Q_j`$ with multiplicity. Then $`r_0,r_2\le1`$, and $`r_1\le2`$ if either $`r_0`$ or $`r_2`$ is one. If both are zero, the normalized quotient would have occupation exactly one, making the original bath's mean occupation $`1+e`$. The hypothesis $`3q-e\ne1`$ excludes this case. The polynomial identity and quotient positivity still hold at that exceptional mean, where the quotient can have three middle-sector entries.
 
