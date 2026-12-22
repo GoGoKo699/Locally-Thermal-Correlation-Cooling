@@ -1,11 +1,22 @@
 # Verification
 
-From the repository root, run the checks with Python 3.11 or newer. Both scripts use the standard library.
+From the repository root, run the checks with Python 3.11 or newer. All three scripts use the standard library. Run them with assertions enabled.
 
 ```bash
+python3 verification/check_register.py
 python3 verification/check_cooling.py
 python3 verification/check_reversible_work.py
 ```
+
+The register checker compares 560 finite cases through seven bath sites with independent vacuum rank sorting on a Gibbs test. It includes inverted populations, the feasibility floor and zero-cost endpoints. It also tests the conditional entropy and variance bounds on 221 seeded random sector permutations, using diagonal-input success probabilities. These stress tests do not certify diamond error for the sampled permutations. Direct enumeration of 16 mixtures checks the mean, variance, vacuum probability, entropy sandwich and the variance of log eigenvalues for each Gaussian component. The final line gives the [three limiting costs](../science/fluctuations.md) in nats per bath site, rounded to six decimals. In order, the three baths are unrestricted, concentrated and Gaussian.
+
+```text
+560 finite frontiers, 221 sector permutation tests
+16 mixtures and their Gaussian components
+Costs (nats/site): 0.178147, 0.205769, 0.274358
+```
+
+The [joint reset proof](../science/joint-reset.md) establishes the all-input guarantee. The fluctuation proof establishes the limiting converse and matching supply. The other two scripts should report five and three passing tests respectively.
 
 - Exact rational probabilities check the hot and cold natural-orbital spectrum against independent sorting in every joint number sector for baths of two through seven modes. The cases include positive and inverted bath occupations and both endpoints of the feasible reset range.
 - Exhaustive sector-count enumeration for baths of two through five modes checks the partition bound at interior reset points across bath occupations on both sides of infinite temperature. For nonnegative temperatures it also checks the bound for Gibbs-input cooling.

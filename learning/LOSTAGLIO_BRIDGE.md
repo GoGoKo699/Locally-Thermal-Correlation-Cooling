@@ -15,6 +15,14 @@ Take two bath sites with $`q=1/4`$ and ask for an exact vacuum reset. Give the s
 
 The example gives an upper bound for the minimum required resource. The [finite-bath converse](../science/frontier.md) supplies the matching lower bound by counting eigenvalues inside each energy sector and applying an entropy variational bound. The [two-mode witness](../science/witnesses-and-extensions.md) shows that a separable bath with these same marginal occupations cannot reduce a Gibbs target below $`1/16`$, even when the controller can interact with all three modes.
 
+## A vacuum test on two targets
+
+Section II A uses the fact that a common Gibbs product is fixed. Apply that observation with a freely chosen test occupation $`w`$. Since all inputs must work, the proof can choose a temperature different from the one at the bath sites.
+
+Take four bath sites, two targets, $`w=1/2`$ and error $`x=1/4`$. In the extracted block, give vacuum probability $`3/4`$ and each other string probability $`1/12`$. Its mean count is $`1/3`$. Two independent spectators at half filling add one excitation on average, so the Fourier rotation gives every site occupation $`q=1/3`$. A fixed exchange gives exactly the requested joint error. The cost is $`4h(1/3)-2\ln 2-h(1/4)-(\ln 3)/4`$ nats.
+
+On the common Gibbs test at half filling the reference vacuum probability is $`1/4`$. Changing it to $`3/4`$ while keeping the conditional distributions fixed gives the [relative entropy equality](../science/joint-reset.md#converse-and-equality). For a growing block the two conditional bath energies can separate by order bath size. [The fluctuation proof](../science/fluctuations.md) bounds that separation and explains why a Gaussian supply cannot take full advantage of joint failures.
+
 ## A bath can retain useful free energy after reset
 
 After the cold mode has been extracted and swapped, the other bath modes may still carry excess free energy. Follow the [three-mode ledger](../science/reversible-work.md#work-equality-for-a-reset-channel) and derive the bath loss from energy and entropy conservation. Check that its excess over the target free-energy gain is exactly final target–bath mutual information. The zero-excess condition leads to the [sector-spectrum criterion](../science/reversible-work.md#what-the-bath-spectrum-must-contain). Compare the relative entropy used for asymptotic mean work with the review's deterministic work costs in Section II C.3.

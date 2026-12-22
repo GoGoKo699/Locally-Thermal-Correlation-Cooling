@@ -29,6 +29,8 @@ The diagonal mixture with $`r=q`$ and $`z=0`$ attains the floor. With coherence,
 
 ## Cooling several targets exactly
 
+For positive error on the whole register, see the [finite formula and its equality conditions](joint-reset.md). At zero error the following rank test also decides feasibility for a specified bath.
+
 Let the bath supply $`m\ge1`$ equal-gap modes with local Gibbs occupation $`q`$. The task is to put $`t`$ targets in vacuum using a single number-conserving unitary. First test the unitary on target input $`\tau_q^{\otimes t}`$, uncorrelated with the bath. For $`0\lt q\lt 1`$, let $`r_j`$ be the rank of the bath state compressed to its $`j`$-particle sector. Set ranks and binomial coefficients outside their natural ranges to zero.
 
 Perfect cooling is possible for that bath state exactly when, for every total particle number $`k`$,

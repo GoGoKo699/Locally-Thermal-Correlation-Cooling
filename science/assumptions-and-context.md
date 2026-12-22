@@ -15,6 +15,8 @@ The reset error of a channel $`\Phi`$ on the target is
 
 This measures the worst distance from vacuum replacement over inputs that may be entangled with a reference. The [frontier proof](frontier.md) tests an input chosen for the requested error and attains the bound with a replacement channel for every input. In the non-inverted regime the Gibbs input alone gives the same lower bound. Exact reset corresponds to $`x=0`$ and is feasible when $`mq\le m-1`$. At $`x=q`$, a site from an uncorrelated Gibbs product suffices.
 
+For [joint reset](joint-reset.md), replace the target by $`t`$ qubits of the same gap and the output vacuum by $`|0^t\rangle`$. The distance is charged once on this whole channel. Many targets can be excited on the same failed trial. The [variance constraint](fluctuations.md) concerns the initial total occupation of the bath, with no observation of that occupation made available to the controller.
+
 ## Correlation inventory and consumption
 
 The charged resource is the bath's initial total correlation in nats,

@@ -1,6 +1,6 @@
 # Project understanding map
 
-The 30 milestones trace the exact cooling and reset frontier from thermal operations and spectral rearrangement. The first 12 establish the prerequisites. The remaining 18 develop the finite-bath proof, its construction and the extensions. The [Lostaglio bridge](LOSTAGLIO_BRIDGE.md) gives the educational anchor and a worked two-mode example.
+The 30 milestones trace the exact cooling and reset frontier from thermal operations and spectral rearrangement. The first 12 connect individual Gibbs marginals to the entropy cost of a channel. The remaining 18 build the one-site proof, then follow joint failures from finite registers to a macroscopic energy constraint. The [Lostaglio bridge](LOSTAGLIO_BRIDGE.md) gives the educational anchor and a worked two-mode example.
 
 ## Background and preliminaries
 
@@ -278,7 +278,7 @@ The 30 milestones trace the exact cooling and reset frontier from thermal operat
 
 **Prerequisites.** [M10](#m10-reset-error-with-a-reference), [M16](#m16-an-exponential-tilt-for-cooling), [M18](#m18-the-crossing-of-the-two-counts), [M22](#m22-extracting-the-mode-with-local-rotations).
 
-**Conceptual connection.** A guarantee on every input can be stronger than a guarantee on one inverted thermal input.
+**Conceptual connection.** A guarantee on every input can be stronger than a guarantee on one inverted thermal input. Verify this by checking both basis outputs of the [interacting counterexample](../science/witnesses-and-extensions.md#a-population-inverted-counterexample).
 
 **Canonical source.** [Frontier and proof](../science/frontier.md).
 
@@ -322,46 +322,46 @@ The 30 milestones trace the exact cooling and reset frontier from thermal operat
 
 **Central question.** Which dimensions decide whether a perfect simultaneous reset is possible?
 
-**Understanding target.** Convolve the bath's sector ranks with the degeneracies of full-rank target inputs. Compare each total-sector rank with the target-vacuum dimension.
+**Understanding target.** Convolve the bath sector ranks with the degeneracies of full-rank target inputs. Compare each total-sector rank with the target-vacuum dimension. Sum the constraints using a fugacity and construct delocalized vacuum orbitals at equality.
 
-**Prerequisites.** [M04](#m04-charge-sectors-and-their-dimensions), [M13](#m13-the-one-target-problem), [M20](#m20-the-entropy-frontier).
+**Prerequisites.** [M04](#m04-charge-sectors-and-their-dimensions), [M13](#m13-the-one-target-problem), [M21](#m21-a-cold-orbital-hidden-in-warm-sites).
 
-**Conceptual connection.** The zero-error task reduces to a capacity for support rather than a weighted excitation score.
+**Conceptual connection.** At zero error the remaining warm orbitals must hold all initial bath excitations.
 
-**Canonical source.** [Witnesses and extensions](../science/witnesses-and-extensions.md).
+**Canonical source.** [Exact joint reset](../science/witnesses-and-extensions.md#cooling-several-targets-exactly).
 
-### M28 Several cold orbitals
+### M28 Joint failures and the Gibbs test
 
-**Central question.** How do ranks and entropy determine the exact multiple-target cost?
+**Central question.** What bath makes the targets fail together at minimum initial cost?
 
-**Understanding target.** Sum the rank constraints with a fugacity and apply the Gibbs variational principle. Construct equally delocalized vacuum orbitals at equality.
+**Understanding target.** Divide a Gibbs block into vacuum and nonvacuum events. Reweight them to the allowed joint error, solve the mean equation and explain why the comparison state saturates the relative entropy bound. Recover the optimal sector ranks from equality.
 
-**Prerequisites.** [M21](#m21-a-cold-orbital-hidden-in-warm-sites), [M27](#m27-rank-packing-for-several-targets).
+**Prerequisites.** [M02](#m02-the-product-gibbs-fixed-point), [M07](#m07-relative-entropy-and-a-constraint), [M10](#m10-reset-error-with-a-reference), [M27](#m27-rank-packing-for-several-targets).
 
-**Conceptual connection.** The hot orbitals must hold all of the bath's initial excitation.
+**Conceptual connection.** Even with an arbitrary input, one product test can determine the spectrum of an interior optimizer.
 
-**Canonical source.** [Witnesses and extensions](../science/witnesses-and-extensions.md).
+**Canonical source.** [The finite register theorem](../science/joint-reset.md).
 
-### M29 An interacting counterexample
+### M29 Energy fluctuations and Gaussian baths
 
-**Central question.** Where does quadratic optimality fail for thermal-input cooling?
+**Central question.** What does the supply need to gain an extensive saving at fixed joint error?
 
-**Understanding target.** Verify the four rational bath weights and their sector assignment at inverted population. Compare their entropy with the quadratic bound.
+**Understanding target.** Bound the difference in conditional mean occupation using total variance. Explain how the successful and remaining weights obey different entropy bounds, why a mixture attains them and why independent orbital occupations force the zero-error cost density.
 
-**Prerequisites.** [M19](#m19-choosing-the-tilt-at-positive-temperature), [M23](#m23-uniform-reset-at-inverted-populations), [M25](#m25-the-two-site-separability-floor).
+**Prerequisites.** [M05](#m05-number-pinching), [M08](#m08-normal-orbitals), [M28](#m28-joint-failures-and-the-gibbs-test).
 
-**Conceptual connection.** Check both basis input outputs to see why the example does not contradict the uniform reset theorem.
+**Conceptual connection.** Equal single-site temperatures permit radically different fluctuations in both total energy and log eigenvalues.
 
-**Canonical source.** [Witnesses and extensions](../science/witnesses-and-extensions.md).
+**Canonical source.** [The variance tradeoff](../science/fluctuations.md).
 
 ### M30 The complete resource account
 
-**Central question.** Which parts of the initial bath inventory are spent during reset, and what bath spectra attain the minimum work on the Gibbs test?
+**Central question.** What distinguishes the correlation supplied before reset from work spent restoring the bath?
 
-**Understanding target.** Derive the Gibbs-test work identity and the equality condition of zero final target–bath mutual information. Trace the two qubit occupation ratios through the sector-spectrum identity, and explain why the fully separable construction needs a larger initial inventory at the same work.
+**Understanding target.** Reconcile the finite and growing-register costs with their respective bath restrictions. On the three-site Gibbs test derive the work identity, check the equality condition of zero final target–bath mutual information and trace the occupation ratios through the sector-spectrum identity. Explain why a fully separable construction can need a larger inventory at the same work.
 
-**Prerequisites.** [M04](#m04-charge-sectors-and-their-dimensions), [M10](#m10-reset-error-with-a-reference), [M11](#m11-separability-and-partial-transpose), [M12](#m12-inventory-and-formation-work), [M20](#m20-the-entropy-frontier), [M26](#m26-separable-reset-for-an-unknown-input).
+**Prerequisites.** [M12](#m12-inventory-and-formation-work), [M24](#m24-the-large-bath-inventory), [M26](#m26-separable-reset-for-an-unknown-input), [M29](#m29-energy-fluctuations-and-gaussian-baths).
 
-**Conceptual connection.** At fixed reset error, the work ledger credits the spent bath for the free energy it still holds. The simultaneous requirement of low initial inventory and minimum work constrains the bath's spectrum inside each occupation sector.
+**Conceptual connection.** Energy fluctuations affect which initial states a supplier can deliver. Reversible recovery separately credits the spent bath for the free energy it still holds.
 
-**Canonical source.** [Three-mode reset at minimum reversible work](../science/reversible-work.md) and [verification](../verification/README.md).
+**Canonical source.** [Register cost](../science/fluctuations.md), [three-mode reset at minimum reversible work](../science/reversible-work.md) and [verification](../verification/README.md).
