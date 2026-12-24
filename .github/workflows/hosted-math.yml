@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '98c908c533f1b862509eb85121a411f01ff2d2ad'
+      CAPTURE_REVISION: 'f989f5aba97d3f07a5b2e186202ff0ac526d2b88'
       PROOF_PAGE: 'science/noisy-reset.md'
     steps:
       - name: Check out validation helper source
