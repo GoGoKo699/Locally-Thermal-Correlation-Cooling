@@ -4,6 +4,18 @@
 
 One optimal bath hides a block of orbitals that is jointly empty with the required success probability. A fixed mode rotation exposes the block and an exchange transfers it to the targets. The [finite-register theorem](science/joint-reset.md) gives the minimum initial total correlation for every joint error tolerance, allowing arbitrary conserving interactions.
 
+## What survives noisy storage?
+
+Suppose every pair of bath spins is a thermal product at excitation probability $`1/4`$. Allow half the full thermal entropy as initial total correlation. Each site independently keeps its state with probability $`r`$ and returns to thermal equilibrium otherwise. For $`\lfloor\log_{4/3}n\rfloor`$ targets and $`n`$ bath spins, the [optimal joint reset](science/noisy-reset.md) satisfies
+
+```math
+\sqrt n\,r-2\sqrt{\ln n}\to x
+\quad\Longrightarrow\quad
+1-\epsilon_n^*\to\Phi(x)/2.
+```
+
+Here $`\epsilon_n^*`$ is the least half-diamond error and $`\Phi`$ is the standard normal CDF. At the center, **one quarter** is optimal in the limit. [Locally Thermal Memory](https://github.com/GoGoKo699/Locally-Thermal-Memory) bounds how often any quantum bath can trigger a rare thermal event. Here the Gibbs target input forces just such an event. A fixed permutation within each bath excitation sector and a block exchange attain the bound without flags.
+
 ## The role of energy fluctuations
 
 Consider equal gaps, 30% excitation at every bath site, one target per two bath sites and 25% allowed half-diamond error to joint vacuum replacement. As the bath grows, the minimum cost per bath site depends on the supplied state.
@@ -41,7 +53,7 @@ The [two-mode witness, multiple-target theorem and inverted example](science/wit
 ## Read and reproduce
 
 - [Science overview](science/README.md) leads from the physical model to the proof and the limits of the result.
-- [Learning route](learning/README.md) starts from Lostaglio’s thermodynamics review and develops the argument over [30 milestones](learning/MILESTONES.md).
+- [Learning route](learning/README.md) starts from Watrous on channels and entropy, with Lostaglio on thermal operations and develops the argument over [30 milestones](learning/MILESTONES.md).
 - [References](references/RELATED_WORK.md) separate the inherited methods from the finite-bath results.
 - [Reading guide](llms.txt) maps scientific questions to their authoritative pages.
 
@@ -51,6 +63,7 @@ Run the finite checks with Python 3.11 or later. The [verification guide](verifi
 python verification/check_register.py
 python verification/check_cooling.py
 python verification/check_reversible_work.py
+python3 verification/check_storage.py
 ```
 
 ## Purpose and contact

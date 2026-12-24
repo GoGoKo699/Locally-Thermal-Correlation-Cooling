@@ -7,6 +7,7 @@
 - [Overview](science/README.md): central question and routes through the account.
 - [Assumptions and context](science/assumptions-and-context.md): finite bath, equal gaps, independent target and supplied correlation.
 - [Joint reset](science/joint-reset.md) gives the finite-register formula, including nonzero whole-register error, and characterizes the optimal spectrum.
+- [Reset after noisy storage](science/noisy-reset.md) gives the reset law for a stored bath. A test on thermal targets and a permutation within each excitation sector give the optimal Gaussian profile after independent storage noise.
 - [Fluctuations](science/fluctuations.md) derives the variance-constrained asymptotic cost and the stronger restriction for Gaussian baths. Arbitrary number-conserving controls are allowed throughout.
 - [One-target frontier](science/frontier.md): cooling and half-diamond reset theorem, sector sorting, partition bound, and cold-orbital extraction.
 - [Witnesses and extensions](science/witnesses-and-extensions.md): separability floor, multiple perfect resets, and the population-inverted separation.
@@ -16,6 +17,7 @@
 ## Learn and reproduce
 
 - [Learning index](learning/README.md): entry points by learning goal.
-- [Lostaglio bridge](learning/LOSTAGLIO_BRIDGE.md): source sections, notation and a worked example.
+- [Watrous bridge](learning/WATROUS_BRIDGE.md) connects tests, channels and entropy to the 21-spin example.
+- [Lostaglio supplement](learning/LOSTAGLIO_BRIDGE.md): source sections, notation and a worked example.
 - [Milestones](learning/MILESTONES.md): 30 background and narrative targets.
 - [Verification](verification/README.md): finite checks, expected output and its interpretation.

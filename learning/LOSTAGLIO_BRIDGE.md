@@ -1,6 +1,6 @@
 # From thermal operations to cooling with bath correlations
 
-The educational anchor is Matteo Lostaglio, *An introductory review of the resource theory approach to thermodynamics*, Reports on Progress in Physics **82**, 114001 (2019). Use the [open author version, v2](https://arxiv.org/pdf/1807.11549v2) and the [published article](https://doi.org/10.1088/1361-6633/ab46e5). Sections I B–C introduce energy-preserving control with a Gibbs environment. Sections II A–B cover Gibbs-stochastic population maps and majorization. Sections II C.2–3 explain free energy and work of formation. Section III A connects time-translation symmetry to coherence.
+This thermodynamics supplement accompanies the [Watrous guide](WATROUS_BRIDGE.md). Read Matteo Lostaglio, *An introductory review of the resource theory approach to thermodynamics*, Reports on Progress in Physics **82**, 114001 (2019). Use the [open author version, v2](https://arxiv.org/pdf/1807.11549v2) and the [published article](https://doi.org/10.1088/1361-6633/ab46e5). Sections I B–C introduce energy-preserving control with a Gibbs environment. Sections II A–B cover Gibbs-stochastic population maps and majorization. Sections II C.2–3 explain free energy and work of formation. Section III A connects time-translation symmetry to coherence.
 
 | From the review | In this project |
 |---|---|

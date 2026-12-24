@@ -6,6 +6,7 @@ The bath and target have the same local energy gap. Each bath site looks Gibbs i
 |---|---|
 | [Assumptions and context](assumptions-and-context.md) | The supplied bath, the charge-preserving control class, the error criterion and the correlation resource. |
 | [Joint reset at finite error](joint-reset.md) | The feasibility floor, optimal bath, tight relative entropy identity and spectrum at equality. |
+| [Reset after noisy storage](noisy-reset.md) | A test on thermal targets and a permutation within each excitation sector give the optimal Gaussian profile after independent storage noise. |
 | [Energy fluctuations](fluctuations.md) | Optimal correlation per bath site at fixed register fraction and error, and the Gaussian restriction. |
 | [One-qubit cooling and reset frontier](frontier.md) | Sector sorting, the entropy upper bound, and the attaining nearest-neighbor circuit. |
 | [Witnesses and extensions](witnesses-and-extensions.md) | The two-mode separability floor, exact reset of several targets, and the population-inverted counterexample. |
