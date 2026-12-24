@@ -1,6 +1,6 @@
 # Project understanding map
 
-The 30 milestones trace the exact cooling and reset frontier from thermal operations and spectral rearrangement. The first 12 connect individual Gibbs marginals to the entropy cost of a channel. The remaining 18 build the one-site proof, then follow joint failures from finite registers to a macroscopic energy constraint. The [Lostaglio bridge](LOSTAGLIO_BRIDGE.md) gives the educational anchor and a worked two-mode example.
+The 30 milestones trace the exact cooling and reset frontier from thermal operations and spectral rearrangement. The first 12 connect individual Gibbs marginals to the entropy cost of a channel. The remaining 18 build the one-site proof, then follow joint failures from finite registers to a macroscopic energy constraint. For noisy storage, work through M03, M10, M27 and M28 alongside the [Watrous guide](WATROUS_BRIDGE.md). The [Lostaglio supplement](LOSTAGLIO_BRIDGE.md) gives the thermodynamic background and a worked two-mode example.
 
 ## Background and preliminaries
 
@@ -32,7 +32,7 @@ The 30 milestones trace the exact cooling and reset frontier from thermal operat
 
 **Central question.** How can two equally warm sites describe a different joint resource?
 
-**Understanding target.** Find two states with the same thermal marginals and distinct joint entropies. Connect the missing entropy to total correlation.
+**Understanding target.** Find two states with the same thermal marginals and distinct joint entropies. Connect the missing entropy to total correlation. For [noisy storage](WATROUS_BRIDGE.md#a-bath-with-thermal-pairs), check all four pair probabilities from the 64 seeds. Use entropy concavity to show that an equal mixture with the thermal product spends at most half the thermal entropy.
 
 **Prerequisites.** [M01](#m01-one-thermal-mode).
 
@@ -116,7 +116,7 @@ The 30 milestones trace the exact cooling and reset frontier from thermal operat
 
 **Central question.** What guarantee does half-diamond error provide?
 
-**Understanding target.** Compare the output states for two replacement channels tensored with an identity channel and recover the trace distance of the replacement states.
+**Understanding target.** Compare the output states for two replacement channels tensored with an identity channel and recover the trace distance of the replacement states. In the [block exchange](WATROUS_BRIDGE.md#count-the-places-where-a-block-is-empty), show why the half-diamond error equals the probability of at least one excitation in the whole block. See Watrous §§3.3.2–3.3.3.
 
 **Prerequisites.** [M09](#m09-a-fermionic-swap).
 
@@ -322,7 +322,7 @@ The 30 milestones trace the exact cooling and reset frontier from thermal operat
 
 **Central question.** Which dimensions decide whether a perfect simultaneous reset is possible?
 
-**Understanding target.** Convolve the bath sector ranks with the degeneracies of full-rank target inputs. Compare each total-sector rank with the target-vacuum dimension. Sum the constraints using a fugacity and construct delocalized vacuum orbitals at equality.
+**Understanding target.** Convolve the bath sector ranks with the degeneracies of full-rank target inputs. Compare each total-sector rank with the target-vacuum dimension. Sum the constraints using a fugacity and construct delocalized vacuum orbitals at equality. For a [diagonal bath after storage](WATROUS_BRIDGE.md#count-the-places-where-a-block-is-empty), count the strings with five excitations that leave the first ten of 21 sites empty. Use M06 to choose which strings to move there.
 
 **Prerequisites.** [M04](#m04-charge-sectors-and-their-dimensions), [M13](#m13-the-one-target-problem), [M21](#m21-a-cold-orbital-hidden-in-warm-sites).
 
@@ -334,13 +334,13 @@ The 30 milestones trace the exact cooling and reset frontier from thermal operat
 
 **Central question.** What bath makes the targets fail together at minimum initial cost?
 
-**Understanding target.** Divide a Gibbs block into vacuum and nonvacuum events. Reweight them to the allowed joint error, solve the mean equation and explain why the comparison state saturates the relative entropy bound. Recover the optimal sector ranks from equality.
+**Understanding target.** Divide a Gibbs block into vacuum and nonvacuum events. Reweight them to the allowed joint error, solve the mean equation and explain why the comparison state saturates the relative entropy bound. Recover the optimal sector ranks from equality. In the [noisy setting](../science/noisy-reset.md), evaluate the same vacuum test at the bath temperature. Explain how its size $`(3/4)^t`$ and the projective list length determine the threshold, then predict the limiting success at its center for a half budget.
 
 **Prerequisites.** [M02](#m02-the-product-gibbs-fixed-point), [M07](#m07-relative-entropy-and-a-constraint), [M10](#m10-reset-error-with-a-reference), [M27](#m27-rank-packing-for-several-targets).
 
 **Conceptual connection.** Even with an arbitrary input, one product test can determine the spectrum of an interior optimizer.
 
-**Canonical source.** [The finite register theorem](../science/joint-reset.md).
+**Canonical source.** [The finite register theorem](../science/joint-reset.md) and [reset after noisy storage](../science/noisy-reset.md).
 
 ### M29 Energy fluctuations and Gaussian baths
 
