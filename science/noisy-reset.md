@@ -58,7 +58,7 @@ Number conservation fixes $`G_t\otimes G_n`$ because it is scalar on each total-
 \in [n^{-b},(4/3)n^{-b}).
 ```
 
-The [thermal testing theorem in Locally Thermal Memory](https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/065cc574b71ac0a8bd7d5993f39a6ea1f34c21c1/science/rare-events.md) applies to every quantum supply with the pair marginals and initial entropy bound above. In this window any sequence of effects with $`\mathrm{Tr}(E G_n)=O(n^{-b})`$ has acceptance at most $`\alpha\Phi(x)+o(1)`$ on the stored states. Applying it to the pulled-back effects proves the upper bound, including for coherent baths and interacting controllers. The argument needs only the thermal weight of the effect. The sector ranks below belong to a particular construction.
+The [thermal testing theorem in Locally Thermal Memory](https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/2265eca1ea57bd5181e663d223fcfa958c4a56f2/science/rare-events.md) applies to every quantum supply with the pair marginals and initial entropy bound above. In this window any sequence of effects with $`\mathrm{Tr}(E G_n)=O(n^{-b})`$ has acceptance at most $`\alpha\Phi(x)+o(1)`$ on the stored states. Applying it to the pulled-back effects proves the upper bound, including for coherent baths and interacting controllers. The argument needs only the thermal weight of the effect. The sector ranks below belong to a particular construction.
 
 ## A supply with only linearly many possible words
 
