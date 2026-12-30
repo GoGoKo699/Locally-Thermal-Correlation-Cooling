@@ -66,6 +66,14 @@ python verification/check_reversible_work.py
 python3 verification/check_storage.py
 ```
 
+## Two bath energies improve perfect cooling
+
+For n divisible by four, the maximum exact reset size is 3n/4 − (1.681665725… + o(1)) √n/log₂ n. Restricting the bath to weight n/4 gives the larger coefficient 1.892941903….
+
+Number conservation turns the rank budget into empty sites that can be swapped with the input. See also [Thermal-Marginal-Rank](https://github.com/GoGoKo699/Thermal-Marginal-Rank). The missing Schmidt directions impose a count-dependent limit on overlap with product Gibbs.
+
+[Result and argument](science/two-energies.md)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
