@@ -21,3 +21,6 @@
 - [Lostaglio supplement](learning/LOSTAGLIO_BRIDGE.md): source sections, notation and a worked example.
 - [Milestones](learning/MILESTONES.md): 30 background and narrative targets.
 - [Verification](verification/README.md): finite checks, expected output and its interpretation.
+
+Two bath energies improve perfect cooling — science/two-energies.md
+For n divisible by four, the maximum exact reset size is 3n/4 − (1.681665725… + o(1)) √n/log₂ n. Restricting the bath to weight n/4 gives the larger coefficient 1.892941903….
